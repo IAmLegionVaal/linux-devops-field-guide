@@ -1,0 +1,10 @@
+# Local credentials, logs and diagnostic artifacts
+.env
+.env.*
+*.pem
+*.key
+*.pcap
+*.pcapng
+*.log
+*.bak
+.venv/
